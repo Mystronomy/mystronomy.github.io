@@ -321,6 +321,8 @@
     }
 
     .button {
+      appearance: none;
+      -webkit-appearance: none;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -332,7 +334,13 @@
       color: var(--text);
       background: var(--card);
       box-shadow: none;
+      font: inherit;
+      font-size: 0.98rem;
+      line-height: 1;
       font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
       transition: transform 160ms ease, background-color 160ms ease, border-color 160ms ease;
     }
 
@@ -1007,11 +1015,11 @@
           </p>
         </div>
         <div class="contact-actions" aria-label="Contact actions">
-          <a class="button primary" id="email-link" href="mailto:wilngu78@gmail.com?subject=Hello%20William&body=Hi%20William%2C%0A%0AI%20would%20like%20to%20get%20in%20touch%20about...">
+          <a class="button primary" id="email-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=wilngu78%40gmail.com&su=Hello%20William&body=Hi%20William%2C%0A%0AI%20would%20like%20to%20get%20in%20touch%20about..." target="_blank" rel="noopener">
             Email William →
           </a>
-          <a class="button" href="https://mail.google.com/mail/?view=cm&fs=1&to=wilngu78%40gmail.com&su=Hello%20William&body=Hi%20William%2C%0A%0AI%20would%20like%20to%20get%20in%20touch%20about..." target="_blank" rel="noopener">
-            Open in Gmail
+          <a class="button" href="mailto:wilngu78@gmail.com?subject=Hello%20William&body=Hi%20William%2C%0A%0AI%20would%20like%20to%20get%20in%20touch%20about...">
+            Use mail app
           </a>
           <button class="button" type="button" id="copy-email" data-email="wilngu78@gmail.com">
             Copy email
@@ -1050,20 +1058,22 @@
 
     setTheme(root.dataset.theme === 'light' ? 'light' : 'dark');
 
-    copyEmailButton.addEventListener('click', async () => {
-      const email = copyEmailButton.dataset.email;
+    if (copyEmailButton && copyFeedback) {
+      copyEmailButton.addEventListener('click', async () => {
+        const email = copyEmailButton.dataset.email;
 
-      try {
-        await navigator.clipboard.writeText(email);
-        copyFeedback.textContent = 'Email copied to clipboard.';
-      } catch (error) {
-        copyFeedback.textContent = email;
-      }
+        try {
+          await navigator.clipboard.writeText(email);
+          copyFeedback.textContent = 'Email copied to clipboard.';
+        } catch (error) {
+          copyFeedback.textContent = email;
+        }
 
-      setTimeout(() => {
-        copyFeedback.textContent = '';
-      }, 2500);
-    });
+        setTimeout(() => {
+          copyFeedback.textContent = '';
+        }, 2500);
+      });
+    }
 
     const observer = new IntersectionObserver(
       entries => {
