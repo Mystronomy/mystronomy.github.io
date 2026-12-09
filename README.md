@@ -9,6 +9,3 @@ Selected work
 - Starwake — A multiplayer space strategy game I built and published on Roblox. I used Luau to handle gameplay, player progression, and saving data between sessions.
 - Wheat supply and climate — A team project at UIC. I used Python, pandas, and SQL to prepare the data, documented how we handled missing values, and plotted climate trends with Matplotlib.
 - Discord music bot — A Python bot that connects Discord to Lavalink so people can search for songs, manage playlists, and queue music together.
-
-Credits
-Chicago photograph by Pedro Lastra on Unsplash. Typeface by Rasmus Andersson, Inter.
