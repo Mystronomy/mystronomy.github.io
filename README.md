@@ -10,9 +10,5 @@ Selected work
 - Wheat supply and climate — A team project at UIC. I used Python, pandas, and SQL to prepare the data, documented how we handled missing values, and plotted climate trends with Matplotlib.
 - Discord music bot — A Python bot that connects Discord to Lavalink so people can search for songs, manage playlists, and queue music together.
 
-Open index.html in a browser. The site uses HTML, CSS, and vanilla JavaScript and runs on GitHub Pages without a build step.
-
-The project descriptions live in index.html. The resume preview and downloadable PDF are separate copies, so update both when revising the resume. The standalone version embeds both in the HTML. The multi-file version keeps them in assets/resume.png and Resume.pdf.
-
 Credits
 Chicago photograph by Pedro Lastra on Unsplash. Typeface by Rasmus Andersson, Inter.
