@@ -1,7 +1,7 @@
 William Nguyen
 Portfolio · LinkedIn · Email
 
-I’m a software engineer based in Chicago and a computer science graduate from the University of Illinois Chicago. I like working on problems where timing matters, from keeping a player’s progress intact when saves arrive out of order to handling several song requests at once.
+I’m an aspiring software engineer based in Chicago and a computer science graduate from the University of Illinois Chicago. I like working on problems where timing matters, from keeping a player’s progress intact when saves arrive out of order to handling several song requests at once.
 
 This repository contains my personal website. You’ll find my resume, a little about my background, and notes on the projects below.
 Selected work
